@@ -1,8 +1,8 @@
 ## **Saltin asentaminen**
 
-Käytin Saltin asentamiseen virtuaalikoneelleni ohjeistuksena Tero Karvisen artikkelia Salt Quickstart (2018).
+Käytin Saltin asentamiseen virtuaalikoneelleni ohjeistuksena Tero Karvisen artikkelia _Salt Quickstart_ (2018).
 
-Asensin Saltin sudo apt-get -y install salt-minion komennolla. Asennuksen jälkeen käynnistin salt-master.service:n sekä määritin masterin verkko-osoitteen erikseen Salt-master -dokumenttiin Karvisen ohjeen mukaisesti.
+Asensin Saltin `sudo apt-get -y install salt-minion` komennolla. Asennuksen jälkeen käynnistin _salt-master.service_:n sekä määritin masterin verkko-osoitteen erikseen Salt-master -dokumenttiin Karvisen ohjeen mukaisesti.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image.png?w=1024)
 
@@ -50,13 +50,13 @@ Komento muokkaa tiedostoa, ja näyttää vielä erikseen Changes-rivillä muutos
 
 ## **grains.items / Koneen yksityiskohtaiset tiedot Saltilla**
 
-Alla kuvankaappaus osasta Saltin sudo salt '*' grains.items -komennolla kerätystä tiedosta koneestani.
+Alla kuvankaappaus osasta Saltin `sudo salt '*' grains.items` -komennolla kerätystä tiedosta koneestani.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-9.png?w=1024)
 
 ## **Erilaisia Salt-tiloja / salt.states user**
 
-Käytin käyttäjätietojen muokkaamisen Saltilla Saltstackin Salt.states.user -artikkelia (2021).
+Käytin käyttäjätietojen muokkaamisen Saltilla Saltstackin _Salt.states.user_ -artikkelia (2021).
 
 Luodaan ensin sls-tiedosto käyttäjälle, joka halutaan lisätä. Tiedostolla on hyvä olla myös yksinkertaisempi testuser vertailukohteeksi.
 
@@ -68,7 +68,7 @@ Käyttäjän lisääminen sls-tiedostolla onnistui!
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-11.png)
 
 
-Lisätyt käyttäjät belz ja testuser löytyvät myös home-kansiosta omina käyttäjinään, sillä sls-tiedosto luo käyttäjille myös omat käyttäjäkansiot.
+Lisätyt käyttäjät _belz_ ja _testuser_ löytyvät myös home-kansiosta omina käyttäjinään, sillä sls-tiedosto luo käyttäjille myös omat käyttäjäkansiot.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-12.png)
 
