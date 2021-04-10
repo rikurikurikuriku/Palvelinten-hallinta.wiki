@@ -53,6 +53,13 @@ Hain 'find |grep blender|less' -komennolla *minioni2*-minionilta löytyvät Blen
 
 Näyttäisi siltä, että Blender on asentunut minioneille oikein. 
 
+## *Tilan ajaminen paikallisesti*
+
+Käytin tehtävässä tilan ajamiseen tehtävänannosta löytynyttä  'sudo salt-call --local state.apply ... -l debug' -komentoa (käsitelty kurssin toisella luennolla). Ajoin komennolla aiemmin tehdyn Blender-SLS:n. 
+
+Paikallisesti testiympäristössä ajettu *state.apply* ja siihen lisätty debug-tuloste antaa hyödyllistä tietoa esimerkiksi juuri käsitellyn *blender.sls* -tiedoston toiminnasta ja ajosta.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-30.png?w=1024)
 
 ## **Saltin sekä uuden ohjelman asentaminen Digital Ocean -palvelimelle**
 
