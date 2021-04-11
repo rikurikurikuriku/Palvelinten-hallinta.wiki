@@ -39,7 +39,7 @@ Hyvin arkaainen versio blender.sls -tiedostosta näyttää tältä.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-26.png?w=1007)
 
-Näyttäisi kuitenkin siltä, että masterilta minioneille ajetun 'sudo salt '*' state.apply blender' -komennon toiminnot onnistuivat.
+Näyttäisi kuitenkin siltä, että masterilta minioneille ajetun `sudo salt '*' state.apply blender` -komennon toiminnot onnistuivat.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-27.png?w=897)
 
@@ -47,7 +47,7 @@ Blender asentui oikein kohde-minionin kansioon.
 
 ![](blob:https://rikuhypponen.wordpress.com/4d7ffe75-e5c9-443f-9a0d-47b30ba3a95d)
 
-Hain 'find |grep blender|less' -komennolla *minioni2*-minionilta löytyvät Blender-asennukset.
+Hain `find |grep blender|less` -komennolla *minioni2*-minionilta löytyvät Blender-asennukset.
 
  ![](https://rikuhypponen.files.wordpress.com/2021/04/image-29.png?w=1024)
 
@@ -55,7 +55,7 @@ Näyttäisi siltä, että Blender on asentunut minioneille oikein.
 
 ## *Tilan ajaminen paikallisesti*
 
-Käytin tehtävässä tilan ajamiseen tehtävänannosta löytynyttä  'sudo salt-call --local state.apply ... -l debug' -komentoa (käsitelty kurssin toisella luennolla). Ajoin komennolla aiemmin tehdyn Blender-SLS:n. 
+Käytin tehtävässä tilan ajamiseen tehtävänannosta löytynyttä  `sudo salt-call --local state.apply ... -l debug` -komentoa (käsitelty kurssin toisella luennolla). Ajoin komennolla aiemmin tehdyn Blender-SLS:n. 
 
 Paikallisesti testiympäristössä ajettu *state.apply* ja siihen lisätty debug-tuloste antaa hyödyllistä tietoa esimerkiksi juuri käsitellyn *blender.sls* -tiedoston toiminnasta ja ajosta.
 
