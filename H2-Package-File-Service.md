@@ -27,6 +27,10 @@ Apachen asentaminen ohjeen mukaisesti minionien IP:lle onnistui!
 
 Ongelmani on vielä, että käytän tässä tehtävässä minioneita root-oikeuksilla, mutta tuleviin tehtäviin luon minioneille myös tarvittavat käyttäjäryhmät.
 
+Myös käyttäjien kotisivut näyttävät toimivan oikein _state.apply_:n kautta.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-31.png?w=1024)
+
 ## *Uuden sovelluksen asentaminen käsin ja Saltin idempotentin kautta*
 
 Asensin ensin terminaalista `sudo apt-get install -y blender` -komennolla Blender-ohjelman.
