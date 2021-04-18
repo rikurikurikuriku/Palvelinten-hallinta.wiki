@@ -3,3 +3,5 @@
 [H1 Salt, idempotenssi ja Salt palvelimen tilat](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H1-Salt,-idempotenssi-ja-Salt-palvelimen-tilat)
 
 [H2 Package File Service](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H2-Package-File-Service)
+
+[H3 Versionhallintaa](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H3-Versionhallintaa)
