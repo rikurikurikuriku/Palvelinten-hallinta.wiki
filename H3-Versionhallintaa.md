@@ -47,9 +47,9 @@ Sen jälkeen kirjauduin minionille käyttäjänä _testinen_ ja avasin PostgreSq
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-42.png?w=558)
 
-**EDIT:**
+**EDIT 21/04/2021:**
 
-Tunnilla läpikäydyn sls-tiedoston radikaalisti siistitty versio näytti tältä, kiitos palautteista Tero! 
+Tunnilla läpikäydyn sls-tiedoston radikaalisti siistitty versio näytti tältä, kiitti palautteesta Tero! 
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-43.png?w=977)
 
