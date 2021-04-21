@@ -47,4 +47,10 @@ Sen jälkeen kirjauduin minionille käyttäjänä _testinen_ ja avasin PostgreSq
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-42.png?w=558)
 
+**EDIT:**
 
+Tunnilla läpikäydyn sls-tiedoston radikaalisti siistitty versio näytti tältä, kiitos palautteista Tero! 
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-43.png?w=977)
+
+Testattiin vielä myös tunnilla sls:n ajoa paikallisesti `sudo salt-call --local state.apply psql -ldebug` -komennolla.
