@@ -1,0 +1,65 @@
+Neljännen tehtävän tavoitteena on yhdistää shell script -toiminnallisuus sekä Salt-infra.
+
+### **a) Hei maailma!**
+
+Tehdään ensin shell script helloworldille, tallenetaan se _/usr/local/bin_ -kansioon ja testataan se paikallisesti.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-45.png?w=887)
+
+Tiedostolle kannattaa myös muistaa antaa suoritusoikeudet käyttäjälle, ja testata scriptin toimivuus.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-46.png?w=590)
+
+Tehdään uusi kansio shell scriptille _greetz_ srv/salt/ -kansioon, ja siirretään alkuperäinen _greetz_-tiedosto uuteen kansioon tehtyyn bin-alikansioon.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-48.png?w=1024)
+
+Itse init.sls -tiedosto, joka kopioi greetz shell scriptin minionin /usr/local/bin -hakemistoon näyttää tältä. SLS:ssä annetaan myös suoritusoikeuden käyttäjälle.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-49.png?w=1024)
+
+Salt Staten ajo onnistui...
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-50.png?w=982)
+
+Ja näyttäisi siltä, että tehty shell script -komento toimii minionilla.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-51.png?w=912)
+
+### **b) Useita käskyjä sisältävä shell script**
+
+Tedään ensin sh-tiedosto _summer_, joka kertoo ensin kuluvan päivän, kuinka monta päivää on jäljellä kesään (virallisesti 21/6) ja mikä sää Helsingissä on tällä hetkellä. Laskuriin sovelsin [tästä StackOverflown artikkelista](https://stackoverflow.com/questions/6282059/how-do-you-print-the-days-until-a-deadline-from-the-command-line) otettua komentoa sekä tämän [tämän artikkelin](https://ostechnix.com/check-weather-details-command-line-linux/) sää-komento-ohjeistusta. 
+
+Scriptin toiminnallisuus kannattaa myös testata paikallisesti.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-52.png?w=1024)
+
+Tehdään shell script tiedoston ajava _init.sls_ Salt-tiedosto kansioon.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-53.png?w=925)
+
+Ajetaan `sudo salt '*' state.apply` minioneille.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-54.png?w=937)
+
+Näyttäisi siltä, että Curlia ei ole asennettu minioneille, joten muutetaan sls-tiedostoa hieman.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-55.png?w=707)
+
+Lisätään `pkg.installed` -tiedolla Curlin asennus minioneille.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-56.png?w=940)
+
+Curl on nyt asennettu.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-57.png?w=937)
+
+Shell script näyttää toimivan oikein minioni1:llä.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-58.png?w=1024)
+
+
+
+
+
+
