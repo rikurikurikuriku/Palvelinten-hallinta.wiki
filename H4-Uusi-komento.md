@@ -54,9 +54,31 @@ Curl on nyt asennettu.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-57.png?w=937)
 
-Shell script näyttää toimivan oikein minioni1:llä.
+Shell script _summer_ näyttää toimivan oikein minioni1:llä.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-58.png?w=1024)
+
+### **C) Python Shell Script**
+
+Käytin tässä tehtävässä joskus aikaisemmin tekemääni Python-noppasovellusta. Kutsuttakoon tätä sovellusta tehtävää varten nimellä No Dice.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-59.png?w=987)
+
+Sovellus toimii alla olevan mukaisesti.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-60.png?w=817)
+
+Lisätään vielä koodiin `#!/usr/bin/python3` -tietue shell scriptin suoritusta varten.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-61.png?w=841)
+
+Ajetaan nodice:n _init.sls_ tiedosto minioneille (näyttää samalta kuin edellisen tehtävän _init_ eri tiedostopolulla, joten en lisännyt siitä erikseen kuvaa).
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-62.png?w=911)
+
+Python-sovellus No Dice toimii minionilla oikein.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-63.png?w=845)
 
 
 
