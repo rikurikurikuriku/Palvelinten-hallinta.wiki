@@ -5,3 +5,5 @@
 [H2 Package File Service](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H2-Package-File-Service)
 
 [H3 Versionhallintaa](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H3-Versionhallintaa)
+
+[H4 Uusi komento](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H4-Uusi-komento)
