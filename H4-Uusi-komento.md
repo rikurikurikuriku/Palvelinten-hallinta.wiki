@@ -98,7 +98,7 @@ Uusi testbash -tiedosto on lisätty, ja shell scriptit toimivat minionilla.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-70.png?w=783)
 
-e) Aikaisempia projekteja
+### **e) Aikaisempia projekteja**
 
 Ensimmäisen tarkastellaan [Joni Hakalan kurssiprojektia](https://jonihakala208450670.wordpress.com/2019/04/28/kurssityo/). Projektin tarkoituksena on asentaa Salt:in kautta ohjelmia, sovelluksia ja käyttäjäasetuksia eri palvelimille ja raudoille. Kiinnostavan projektista tekee Hakalan tavoite käyttää Saltia eri käyttöjärjestelmiä käyttäville loppukäyttäjille, ja ajattelin itsekin kokeille samantyyppistä ratkaisua omassa loppuprojektissani. 
 
@@ -106,6 +106,22 @@ Toisena raporttina oli [Niina Villmanin Docker-konfigurointi](https://github.com
 
 Kolmentena projektina tarkastelussa [Irene Kunnarin Salt-projekti](https://irenekunnari.wordpress.com/salt-mini-project/).
 Projektin tarkoituksena oli myös testata master/minion -arkkitehtuurin asentamista eri käyttöjärjestelmille, hänellä käytössä näytti olevan eri Linuxin distroja, MacOS Mojave sekä Windowsin eri versioita.
+
+### **f) Aikaisemman projektin testaus**
+
+Kokeilin aikaisemmin mainittua Villmanin Docker-asennusta. Poistin kuitenkin projektista Apache2 -asennusosat, sillä en halua tässä kohtaa sekoittaa minioneilleni nyt asettamiani Apache-asetuksia.
+
+Init-tiedosto näytti jotakuinkin tältä. Pip-asennuksen vuoksi asennan nyt tilan vain toiselle minioneistani (minioni2). Projektiin kuului myös top.sls -tiedosto, jolla koko projekti ajetaan.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-71.png?w=1024)
+
+Näyttäisi siltä, että state.apply:n ajo onnistui. 
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-72.png?w=636)
+
+Tietyt Dockerin osat näyttäväyt siltä, että ne eivät enää ole saatavilla ja/tai ne on konfiguroitu eri tavalla kuin miten ne tulisi nykyään ajaa Dockerin asennusta varten (tarkasteluni mukaan tämä _pkg-installed_ -state ei ole sidoksissa muihin projektin toiminallisuuksiin).
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-73.png?w=982)
 
 
 
