@@ -1,4 +1,4 @@
-Neljännen tehtävän tavoitteena on yhdistää shell script -toiminnallisuus sekä Salt-infra.
+Neljännen tehtävän tavoitteena on yhdistää shell script -toiminnallisuus sekä Salt-infra. Kaikki tehtävät perustuvat Tero Karvisen [Palvelinten hallinta -luentosarjaan](https://terokarvinen.com/2021/configuration-management-systems-palvelinten-hallinta-ict4tn022-spring-2021/#h4-uusi-komento).
 
 ### **a) Hei maailma!**
 
@@ -97,6 +97,15 @@ Siirretään tiedostot `sudo salt '*' state.apply bash4days` -komennolla.
 Uusi testbash -tiedosto on lisätty, ja shell scriptit toimivat minionilla.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-70.png?w=783)
+
+e) Aikaisempia projekteja
+
+Ensimmäisen tarkastellaan [Joni Hakalan kurssiprojektia](https://jonihakala208450670.wordpress.com/2019/04/28/kurssityo/). Projektin tarkoituksena on asentaa Salt:in kautta ohjelmia, sovelluksia ja käyttäjäasetuksia eri palvelimille ja raudoille. Kiinnostavan projektista tekee Hakalan tavoite käyttää Saltia eri käyttöjärjestelmiä käyttäville loppukäyttäjille, ja ajattelin itsekin kokeille samantyyppistä ratkaisua omassa loppuprojektissani. 
+
+Toisena raporttina oli [Niina Villmanin Docker-konfigurointi](https://github.com/niinavi/salt/blob/master/documents/report.md). Niinan tavoitteena oli asentaa Saltin kautta minioneille Docker-konfiguraatio sekä Dockerin toiminallisuuteen kuuluvia 'kontteja' eli sovellus- tai tiedostokokonaisuuksia.
+
+Kolmentena projektina tarkastelussa [Irene Kunnarin Salt-projekti](https://irenekunnari.wordpress.com/salt-mini-project/).
+Projektin tarkoituksena oli myös testata master/minion -arkkitehtuurin asentamista eri käyttöjärjestelmille, hänellä käytössä näytti olevan eri Linuxin distroja, MacOS Mojave sekä Windowsin eri versioita.
 
 
 
