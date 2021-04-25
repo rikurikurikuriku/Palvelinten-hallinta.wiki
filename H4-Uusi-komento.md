@@ -80,6 +80,26 @@ Python-sovellus No Dice toimii minionilla oikein.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/04/image-63.png?w=845)
 
+### **d) Lazy Scripting**
+
+Viedään ensin halutut tiedostot uuteen _bash4days_-kansion bin-kansioon. Tein kansioon myös uuden, aiemmin lisäämättömän _testibash _-shell scripti, joka tulostaa viestin _bash4days_:in toiminnalisuuden testaukseen.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-65.png?w=695)
+
+Tämän jälkeen luodaan kokonaisen Shell Script -kansion siirtävä sls-tiedosto bash4days-kansioon.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-66.png?w=671)
+
+Siirretään tiedostot `sudo salt '*' state.apply bash4days` -komennolla.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-67.png?w=1024)
+
+Uusi testbash -tiedosto on lisätty, ja shell scriptit toimivat minionilla.
+
+![](https://rikuhypponen.files.wordpress.com/2021/04/image-70.png?w=783)
+
+
+
 
 
 
