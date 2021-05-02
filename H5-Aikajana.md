@@ -62,7 +62,9 @@ Myös VSCode näyttää asentuneen Windowsille masterin kautta oikein.
 
 ### **c) Aikajana **
 
-Alla esimerkki aikajanasta `cd /etc/; sudo find -printf '%T+ %p\n'|sort|tail` -komennolla.
+Alla esimerkki aikajanasta `cd /etc/; sudo find -printf '%T+ %p\n'|sort|tail` -komennolla. Lähteenä selvitykseen toimii Debianin manuaali.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-14.png?w=1024)
+
+Komennolle annetaan ensin hakemisto /etc/, ja _cd_ -komennolla siirrytään mainittuun hakemistoon. _Sudo_ viestii käyttäjän syöttävän seuraavan komennon käyttäen sudo-oikeuksia. _Find_-komennolla etsitään mainitusta kohdehakemistosta annettua "%T+ %p\n'" -parametriä. _-printf_ -komento tulostaa annetun parametrin omaavat tiedostoformaatit. _%T_ tulostaa tiedoston viimeisimmän muokkausajankohdan ja_ %p_ tiedoston nimen. _\n_ tekee rivinvaihdon. _|sort|_ järjestää tulosteet ajankohdan mukaisesti.
 
