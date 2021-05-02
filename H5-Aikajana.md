@@ -73,3 +73,8 @@ Muutin hetkellisesti palomuurin asetuksia, ja ajoin uuden aikajanan.
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-15.png?w=1024)
 
 Tehty muutos muutti kahta tiedostoa, nämä eritelty tulosteen kahtena alimpana osana.
+
+### **d) Muutokset aikajanaan Saltilla**
+
+
+
