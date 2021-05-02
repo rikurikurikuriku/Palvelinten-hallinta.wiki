@@ -76,5 +76,22 @@ Tehty muutos muutti kahta tiedostoa, nämä eritelty tulosteen kahtena alimpana 
 
 ### **d) Muutokset aikajanaan Saltilla**
 
+Tehdään samantyyppinen portinavaus UFW:n kautta minioneille.
+
+Luodaan ensin 5050on ja 5050off SLS-tiedostot, jotka avaavat ja sulkevat portin kaikille minioneille.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-19.png?w=1024)
+
+Minionilla asetusten muutosten ajo näytti tältä.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-17.png?w=766)
+
+5050on-tilan ajo onnistui, ja portti on avattu.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-20.png?w=1024)
+
+Nyt minionilta asetukset uudestaan ajettaessa nähdään UF:n onnistunut asennus sekä portin avaus.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-21.png?w=994)
 
 
