@@ -24,9 +24,45 @@ Jostain syystä toiselle minioneista Flask ei asentunut oikein, kun taas toisell
 
 Käytin Windows-pakettivaraston asennukseen ohjeistuksena SaltStackin [omaa tutoriaalia WIndows Package Managementista](https://docs.saltproject.io/en/latest/topics/windows/windows-package-manager.html) sekä Karvisen [Control Windows With Salt](http://terokarvinen.com/2018/control-windows-with-salt/)-artikkelia.
 
+Asennetaan ensin Windows-minionille ohjeen mukaisesti masterin Saltia vastaava Salt-minion.
 
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-5.png?w=613)
 
+Tämän jälkeen Windowsin asennussovelluksessa tulee antaa masterin ip-osoite, ja minionin nimi. Annoin Windows-minioini nimeksi luovasti _'windows'_.
 
+Seuraavaksi masterista tehdään ja testataan yhteys uuteen minioniin alla eritellyn mukaisesti.
 
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-6.png?w=797)
 
+Asennettavalle Windows-Salt -repositiolle tulee luoda uusi kansio sekä antaa sille Slatin root-oikeudet ja käyttäjien kirjoitus- ja muokkausoikeudet (Tässä vaiheessa myös Gitin tulee olla asennettuna masterille).
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-7.png?w=867)
+
+Seuraavana uusimmat Windows-repot tulee päivittää Gitistä masterille.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-8.png?w=953)
+
+Kokeilin tämän jälkeen asentaa Windows-koneelleni VLC Media Playeria masterin kautta.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-9.png?w=887)
+
+VLC asentui oikein Windows-minionilleni.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-10.png?w=1024)
+
+Asennetaan vielä Visual Studio Code masterin kautta.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-13.png?w=1006)
+
+Myös VSCode näyttää asentuneen Windowsille masterin kautta oikein.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-11.png?w=1024)
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-12.png?w=1024)
+
+### **c) Aikajana **
+
+Alla esimerkki aikajanasta `cd /etc/; sudo find -printf '%T+ %p\n'|sort|tail` -komennolla.
+
+![](https://rikuhypponen.files.wordpress.com/2021/05/image-14.png?w=1024)
 
