@@ -60,7 +60,7 @@ Myös VSCode näyttää asentuneen Windowsille masterin kautta oikein.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-12.png?w=1024)
 
-### **c) Aikajana **
+### **c) Aikajana**
 
 Alla esimerkki aikajanasta `cd /etc/; sudo find -printf '%T+ %p\n'|sort|tail` -komennolla. Lähteenä selvitykseen toimii Debianin manuaali.
 
@@ -93,5 +93,4 @@ Minionilla asetusten muutosten ajo näytti tältä.
 Nyt minionilta asetukset uudestaan ajettaessa nähdään UF:n onnistunut asennus sekä portin avaus.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-21.png?w=994)
-
 
