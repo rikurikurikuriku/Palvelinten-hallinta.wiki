@@ -34,11 +34,11 @@ Seuraavaksi masterista tehdään ja testataan yhteys uuteen minioniin alla erite
 
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-6.png?w=797)
 
-Asennettavalle Windows-Salt -repositiolle tulee luoda uusi kansio sekä antaa sille Slatin root-oikeudet ja käyttäjien kirjoitus- ja muokkausoikeudet (Tässä vaiheessa myös Gitin tulee olla asennettuna masterille).
+Asennettavalle Windows-Salt -asetuksille tulee luoda uusi kansio sekä antaa sille Saltin root-oikeudet ja käyttäjien kirjoitus- ja muokkausoikeudet (Tässä vaiheessa myös Gitin tulee olla asennettuna masterille).
 
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-7.png?w=867)
 
-Seuraavana uusimmat Windows-repot tulee päivittää Gitistä masterille.
+Seuraavana Windows-repolista tulee päivittää Gitistä masterille.
 
 ![](https://rikuhypponen.files.wordpress.com/2021/05/image-8.png?w=953)
 
