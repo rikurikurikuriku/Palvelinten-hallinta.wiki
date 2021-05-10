@@ -1,6 +1,6 @@
 ### **Oma moduli**
 
-Tarkoituksenani olisi (mieluiten yhdellä SLS-tiedostolla) luoda OpenVPN:ää käyttävä VPN-serveri, konfiguroida sen suojaus, käynnistää IP-osoitteelle Apache ja heittää mainitun käyttäjän kotisivulle vielä veikeä kotisivu-template.
+Tarkoituksenani olisi (mieluiten yhdellä SLS-tiedostolla) luoda OpenVPN:ää käyttävä VPN-serveri, konfiguroida sen suojaus, ja heittää mainitun käyttäjän kotisivulle (Apache?) vielä veikeä kotisivu-template.
 
 ### **Windowsin Salt-tarkastelua**
 
