@@ -22,4 +22,3 @@ Myös Saltin _pkg.remove_ -komennolla on mahdollista poistaa Windows-minionilta 
 
 Kiinnostava tieto oli myös, että Windowsille on mahdollista ladata nk. Saltin 'stand-alone minion', jonka kautta sovelluspaketteja on mahdollista asentaa, ilman Windowsin omaa asennuskonfigurointia.
 
-### **Oma moduuli**
