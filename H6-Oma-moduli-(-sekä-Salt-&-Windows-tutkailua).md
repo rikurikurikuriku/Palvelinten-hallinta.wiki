@@ -1,3 +1,7 @@
+### **Oma moduli**
+
+Tarkoituksenani olisi (mieluiten yhdellä SLS-tiedostolla) luoda OpenVPN:ää käyttävä VPN-serveri, konfiguroida sen suojaus, käynnistää IP-osoitteelle Apache ja heittää mainitun käyttäjän kotisivulle vielä veikeä kotisivu-template.
+
 ### **Windowsin Salt-tarkastelua**
 
 Tutkin enemmän SaltStackin [Windows Repository -dokumenttia](https://docs.saltproject.io/en/latest/topics/windows/windows-package-manager.html#list-installed-packages), ja kävi ilmi, että Saltilla saa tutkailtua esimerkiksi Windows-minionille asennettuja kaikkia paketteja. 
