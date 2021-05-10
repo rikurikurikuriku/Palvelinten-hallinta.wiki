@@ -9,3 +9,5 @@
 [H4 Uusi komento](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H4-Uusi-komento)
 
 [H5 Aikajana](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H5-Aikajana)
+
+[H6 Oma moduli (sekä Salt & Windows tutkailua)](https://github.com/rikurikurikuriku/Palvelinten-hallinta/wiki/H6-Oma-moduli-(-sek%C3%A4-Salt-&-Windows-tutkailua))
