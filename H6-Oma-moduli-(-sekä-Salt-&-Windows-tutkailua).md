@@ -1,6 +1,6 @@
 ### **Oma moduli**
 
-Tarkoituksenani olisi (mieluiten yhdellä SLS-tiedostolla) luoda OpenVPN:ää käyttäviä uusia minionieja, konfiguroida sen suojaus, ja heittää mainitun käyttäjän kotisivulle (Apache?) vielä veikeä kotisivu-template. Tarkoituksena olisi myös konfiguroida automaattinen ajastettu Salt-tilan ajo ja sivuston päivitys.
+Tarkoituksenani olisi (mieluiten yhdellä SLS-tiedostolla) luoda WireGuardia käyttäviä uusia minionieja ja tutustua VPN-Salt -integraatioon.
 
 ### **Windowsin Salt-tarkastelua**
 
